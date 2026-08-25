@@ -1,0 +1,14 @@
+[app]
+title = Agenda AK
+package.name = agendaak
+package.domain = iquique.cl
+source.dir = .
+version = 1.5.0
+requirements = python3, kivy==2.2.1
+orientation = portrait
+fullscreen = 0
+android.api = 33
+android.minapi = 21
+android.permissions = INTERNET
+[buildozer]
+log_level = 2
