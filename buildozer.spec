@@ -9,6 +9,8 @@ orientation = portrait
 fullscreen = 0
 android.api = 33
 android.minapi = 21
+android.buildtools = 34.0.0
 android.permissions = INTERNET
 [buildozer]
 log_level = 2
+android.accept_sdk_license = True
